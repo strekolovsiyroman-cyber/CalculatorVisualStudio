@@ -1,0 +1,11 @@
+C:\Users\faun\source\repos\Calculators\Calculators\bin\Debug\Calculators.exe.config
+C:\Users\faun\source\repos\Calculators\Calculators\bin\Debug\Calculators.exe
+C:\Users\faun\source\repos\Calculators\Calculators\bin\Debug\Calculators.pdb
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.csproj.AssemblyReference.cache
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.Form1.resources
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.Properties.Resources.resources
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.csproj.GenerateResource.cache
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.csproj.CoreCompileInputs.cache
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.exe
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.pdb
+C:\Users\faun\source\repos\Calculators\Calculators\obj\Debug\Calculators.exe.config
